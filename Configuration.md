@@ -1,4 +1,4 @@
-`[
+> [
           'pidDir' => '/var/www/Projects/test/AMQP-queue/runtime',
           'amqp' => [
               'host' => 'rmq.dzensteam.com',
@@ -35,4 +35,4 @@
                   ]
               ]
           ]
-      ]`
+      ]
